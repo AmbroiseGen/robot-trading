@@ -1,0 +1,32 @@
+name: Entraînement
+on:
+  schedule:
+    - cron: '17 3 * * 0'   # chaque dimanche à 3 h 17 (UTC), 200 simulations
+  workflow_dispatch:        # bouton « Run workflow » : tu choisis le nombre de simulations
+    inputs:
+      essais:
+        description: "Nombre de simulations (1000 à 10000)"
+        default: "10000"
+        required: true
+permissions:
+  contents: write
+jobs:
+  entrainement:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Entraîner
+        run: node robot.js
+        env:
+          ESSAIS: ${{ github.event.inputs.essais || '200' }}
+      - name: Enregistrer les résultats
+        run: |
+          git config user.name "robot-trading"
+          git config user.email "robot-trading@users.noreply.github.com"
+          git add data etat.json docs
+          git commit -m "Entraînement du $(date -u +%F)" || echo "Rien de nouveau"
+          git push

@@ -1,0 +1,8 @@
+{
+  "name": "robot-trading-papier",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Robot d'entraînement en argent fictif : teste des règles chaque semaine et garde seulement ce qui passe le test.",
+  "scripts": { "start": "node robot.js" },
+  "engines": { "node": ">=20" }
+}

@@ -60,7 +60,7 @@
     "trades": 31,
     "gagnes": 6,
     "mois10": 1,
-    "note": -0.17922267000064496
+    "note": -0.17910249152410196
    }
   },
   {
@@ -119,7 +119,7 @@
     "trades": 24,
     "gagnes": 4,
     "mois10": 2,
-    "note": -0.09331288608908106
+    "note": -0.09329288507600275
    },
    "statut": "rejetée",
    "nom": "v14"
@@ -175,12 +175,12 @@
     "note": 0.6631651787112792
    },
    "T": {
-    "an": 11.3,
+    "an": 11.2,
     "baisse": -30,
     "trades": 33,
     "gagnes": 7,
     "mois10": 2,
-    "note": -0.09271411371429028
+    "note": -0.09387617357696898
    },
    "statut": "rejetée",
    "nom": "v15"
@@ -238,12 +238,12 @@
     "note": 0.5363469031377756
    },
    "T": {
-    "an": -2.4,
+    "an": -2.3,
     "baisse": -28,
     "trades": 31,
     "gagnes": 6,
     "mois10": 1,
-    "note": -0.19016581665982057
+    "note": -0.18993792782146535
    }
   },
   {
@@ -304,7 +304,7 @@
     "trades": 31,
     "gagnes": 7,
     "mois10": 1,
-    "note": -0.27801810145263606
+    "note": -0.2776886335491201
    }
   },
   {
@@ -365,7 +365,7 @@
     "trades": 22,
     "gagnes": 5,
     "mois10": 4,
-    "note": -0.053478961357091515
+    "note": -0.05410471267843653
    }
   },
   {
@@ -426,7 +426,7 @@
     "trades": 25,
     "gagnes": 7,
     "mois10": 2,
-    "note": -0.19363460336770122
+    "note": -0.19361981147485663
    }
   },
   {
@@ -482,12 +482,12 @@
     "note": 1.2081073675664227
    },
    "T": {
-    "an": 10,
+    "an": 9.9,
     "baisse": -25,
     "trades": 21,
     "gagnes": 7,
     "mois10": 3,
-    "note": 0.000758071341782629
+    "note": -0.0002628696592935631
    }
   }
  ],
@@ -3431,6 +3431,246 @@
     "note": -0.2087914972128304
    },
    "statut": "rejetée"
+  },
+  {
+   "date": "2026-12-20",
+   "titre": "Réglages combinés",
+   "changement": "voix nécessaires : 3 → 4 ; agitation max : 5 % → 10 %.",
+   "base": "v20",
+   "params": {
+    "uni": "c8",
+    "n": 15,
+    "exitN": 20,
+    "stopK": 1.5,
+    "trailK": 6,
+    "thr": 4,
+    "breadth": 0.5,
+    "volmax": 0.1,
+    "ext": 2,
+    "rsiMax": 80,
+    "maxPos": 2,
+    "risk": 0.025,
+    "riskMin": 0.0168,
+    "units": 2,
+    "addK": 2,
+    "skipWin": 1,
+    "entry": "comite",
+    "btcF": 0,
+    "stopPct": 0,
+    "stopCap": 0,
+    "allin": 0,
+    "beTrail": 0,
+    "heat": 0,
+    "topN": 10,
+    "brake": 0,
+    "park": "cash",
+    "fee": 0.0015
+   },
+   "R": {
+    "an": 166.2,
+    "baisse": -34,
+    "trades": 39,
+    "gagnes": 11,
+    "mois10": 16,
+    "note": 1.3916133157934718
+   },
+   "V": {
+    "an": 101.9,
+    "baisse": -34,
+    "trades": 37,
+    "gagnes": 10,
+    "mois10": 7,
+    "note": 0.7410063264169683
+   },
+   "T": {
+    "an": -9.2,
+    "baisse": -32,
+    "trades": 29,
+    "gagnes": 7,
+    "mois10": 3,
+    "note": -0.3229007264625895
+   },
+   "statut": "rejetée"
+  },
+  {
+   "date": "2026-12-20",
+   "titre": "Réglages combinés",
+   "changement": "positions max : 2 → 3 ; risque max par trade : 2,5 % → 2 %.",
+   "base": "v20",
+   "params": {
+    "uni": "c8",
+    "n": 15,
+    "exitN": 20,
+    "stopK": 1.5,
+    "trailK": 6,
+    "thr": 3,
+    "breadth": 0.5,
+    "volmax": 0.05,
+    "ext": 2,
+    "rsiMax": 80,
+    "maxPos": 3,
+    "risk": 0.02,
+    "riskMin": 0.0134,
+    "units": 2,
+    "addK": 2,
+    "skipWin": 1,
+    "entry": "comite",
+    "btcF": 0,
+    "stopPct": 0,
+    "stopCap": 0,
+    "allin": 0,
+    "beTrail": 0,
+    "heat": 0,
+    "topN": 10,
+    "brake": 0,
+    "park": "cash",
+    "fee": 0.0015
+   },
+   "R": {
+    "an": 163.3,
+    "baisse": -37,
+    "trades": 61,
+    "gagnes": 19,
+    "mois10": 19,
+    "note": 1.2943921717765696
+   },
+   "V": {
+    "an": 94.2,
+    "baisse": -34,
+    "trades": 41,
+    "gagnes": 12,
+    "mois10": 6,
+    "note": 0.6648815031272609
+   },
+   "T": {
+    "an": 8.8,
+    "baisse": -27,
+    "trades": 32,
+    "gagnes": 9,
+    "mois10": 2,
+    "note": -0.05540154345286463
+   },
+   "statut": "rejetée"
+  },
+  {
+   "date": "2026-12-20",
+   "titre": "Réglages combinés",
+   "changement": "stop (en ATR) : 1,5 → 2,5 ; lots de renfort : 2 → 3.",
+   "base": "v20",
+   "params": {
+    "uni": "c8",
+    "n": 15,
+    "exitN": 20,
+    "stopK": 2.5,
+    "trailK": 6,
+    "thr": 3,
+    "breadth": 0.5,
+    "volmax": 0.05,
+    "ext": 2,
+    "rsiMax": 80,
+    "maxPos": 2,
+    "risk": 0.025,
+    "riskMin": 0.0168,
+    "units": 3,
+    "addK": 2,
+    "skipWin": 1,
+    "entry": "comite",
+    "btcF": 0,
+    "stopPct": 0,
+    "stopCap": 0,
+    "allin": 0,
+    "beTrail": 0,
+    "heat": 0,
+    "topN": 10,
+    "brake": 0,
+    "park": "cash",
+    "fee": 0.0015
+   },
+   "R": {
+    "an": 150.7,
+    "baisse": -36,
+    "trades": 37,
+    "gagnes": 11,
+    "mois10": 15,
+    "note": 1.1935263045065532
+   },
+   "V": {
+    "an": 24.2,
+    "baisse": -34,
+    "trades": 26,
+    "gagnes": 7,
+    "mois10": 5,
+    "note": -0.04456667553991023
+   },
+   "T": {
+    "an": 3.9,
+    "baisse": -27,
+    "trades": 21,
+    "gagnes": 5,
+    "mois10": 3,
+    "note": -0.09745065014178766
+   },
+   "statut": "rejetée"
+  },
+  {
+   "date": "2026-12-20",
+   "titre": "Réglages combinés",
+   "changement": "filet suiveur (en ATR) : 6 → 8 ; positions max : 2 → 4 ; risque max par trade : 2,5 % → 1,75 %.",
+   "base": "v20",
+   "params": {
+    "uni": "c8",
+    "n": 15,
+    "exitN": 20,
+    "stopK": 1.5,
+    "trailK": 8,
+    "thr": 3,
+    "breadth": 0.5,
+    "volmax": 0.05,
+    "ext": 2,
+    "rsiMax": 80,
+    "maxPos": 4,
+    "risk": 0.0175,
+    "riskMin": 0.0117,
+    "units": 2,
+    "addK": 2,
+    "skipWin": 1,
+    "entry": "comite",
+    "btcF": 0,
+    "stopPct": 0,
+    "stopCap": 0,
+    "allin": 0,
+    "beTrail": 0,
+    "heat": 0,
+    "topN": 10,
+    "brake": 0,
+    "park": "cash",
+    "fee": 0.0015
+   },
+   "R": {
+    "an": 170.5,
+    "baisse": -41,
+    "trades": 74,
+    "gagnes": 21,
+    "mois10": 19,
+    "note": 1.2757671601597051
+   },
+   "V": {
+    "an": 82.1,
+    "baisse": -36,
+    "trades": 48,
+    "gagnes": 14,
+    "mois10": 7,
+    "note": 0.49115835257013984
+   },
+   "T": {
+    "an": 9,
+    "baisse": -24,
+    "trades": 40,
+    "gagnes": 11,
+    "mois10": 2,
+    "note": 0.012943223861181186
+   },
+   "statut": "rejetée"
   }
  ],
  "executions": [
@@ -3464,7 +3704,16 @@
    "minutes": 0,
    "journal": [],
    "meilleure": "v20"
+  },
+  {
+   "date": "2026-12-20T03:50:59.672Z",
+   "essais": 200,
+   "passe_reglage": 4,
+   "adoptees": 0,
+   "minutes": 0,
+   "journal": [],
+   "meilleure": "v20"
   }
  ],
- "total_essais": 10200
+ "total_essais": 10400
 }
